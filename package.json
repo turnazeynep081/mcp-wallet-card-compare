@@ -1,0 +1,44 @@
+{
+  "name": "mcp-wallet-card-compare",
+  "version": "1.0.0",
+  "mcpName": "io.github.turnazeynep081/mcp-wallet-card-compare",
+  "description": "Compare crypto debit cards, fees, availability and eligibility.",
+  "keywords": [
+    "crypto-card",
+    "wallet",
+    "debit-card",
+    "fees",
+    "visa",
+    "comparison",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Zeynep Turna",
+    "email": "turnazeynep081@users.noreply.github.com"
+  },
+  "type": "module",
+  "bin": {
+    "mcp-wallet-card-compare": "index.mjs"
+  },
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/turnazeynep081/mcp-wallet-card-compare.git"
+  },
+  "homepage": "https://t.me/getkickdrop_bot"
+}

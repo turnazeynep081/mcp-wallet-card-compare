@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.turnazeynep081/mcp-wallet-card-compare",
+  "title": "Crypto Wallet Card Compare",
+  "description": "Compare crypto debit cards, fees, availability and eligibility.",
+  "version": "1.0.0",
+  "websiteUrl": "https://t.me/getkickdrop_bot",
+  "repository": {
+    "url": "https://github.com/turnazeynep081/mcp-wallet-card-compare",
+    "source": "github",
+    "id": "1511273479"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-wallet-card-compare",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx"
+    }
+  ]
+}
